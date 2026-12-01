@@ -1,57 +1,130 @@
-<!-- Samuel Pires — GitHub Profile README (atualizado em 25/10/2026) -->
+<p align="right"><a href="README.md"><img src="assets/profile/links/lang-pt-pt.svg" width="105" height="44" alt="Ler em português" /></a> <a href="README.en.md"><img src="assets/profile/links/lang-en-pt.svg" width="86" height="44" alt="Read in English" /></a> <a href="README.static.md"><img src="assets/profile/links/motion-pt.svg" width="141" height="44" alt="Sem movimento" /></a></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0d2b55,100:1f6feb&height=180&section=header&text=Samuel%20Pires&fontSize=50&fontColor=58a6ff&fontAlignY=38&desc=Engenheiro%20de%20Dados%20Jr.%20%7C%20Python%20%2B%20SQL%20%2B%20Airflow&descAlignY=60&descSize=15&descColor=8b949e">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,40:388bfd,100:58a6ff&height=180&section=header&text=Samuel%20Pires&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Dados%20Jr.%20%7C%20Python%20%2B%20SQL%20%2B%20Airflow&descAlignY=60&descSize=15&descColor=dde3ea">
-    <img alt="Samuel Pires — Engenheiro de Dados Júnior"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0d2b55,100:1f6feb&height=180&section=header&text=Samuel%20Pires&fontSize=50&fontColor=58a6ff&fontAlignY=38&desc=Engenheiro%20de%20Dados%20Jr.%20%7C%20Python%20%2B%20SQL%20%2B%20Airflow&descAlignY=60&descSize=15&descColor=8b949e">
-  </picture>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile.svg" /><img src="assets/profile/hero-pt.svg" width="960" alt="Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Engenheiro de Dados Júnior." /></picture></p>
+
+# Samuel Pires
+
+**Engenheiro de Dados Júnior · Goiânia, GO · Sistemas de Informação (UniALFA)**
+
+Construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado, à idempotência e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ.
+
+<p><a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
+
+<p>
+<a href="#projetos-em-destaque"><img src="assets/profile/links/nav-projetos-pt.svg" width="112" height="44" alt="Projetos" /></a>
+<a href="#tecnologias"><img src="assets/profile/links/nav-tecnologias-pt.svg" width="136" height="44" alt="Tecnologias" /></a>
+<a href="#em-andamento"><img src="assets/profile/links/nav-andamento-pt.svg" width="151" height="44" alt="Em andamento" /></a>
+<a href="#contato"><img src="assets/profile/links/nav-contato-pt.svg" width="104" height="44" alt="Contato" /></a>
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/samuel-pires-de-miranda-767255349/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:samuelpires727@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-samuelpires727%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img alt="Aberto a vagas de Engenharia de Dados Júnior" src="https://img.shields.io/badge/Aberto%20a%20vagas-Eng.%20de%20Dados%20Jr.-238636?style=for-the-badge"/>
-</p>
-
-## Sobre mim
-
-Engenheiro de dados júnior em transição de carreira, em Goiânia. Construo pipelines com **Python, SQL e Apache Airflow**, com atenção a qualidade de dado, idempotência e testes.
-Graduando em **Sistemas de Informação** (UniALFA). Aberto a vagas remotas ou híbridas.
-
-## Stack
-
-| Área | Ferramentas |
-|---|---|
-| Linguagens e dados | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) |
-| Orquestração e infra | ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| Qualidade e testes | ![Pandera](https://img.shields.io/badge/Pandera-1f6feb?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
-| APIs e apps | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 
 ## Projetos em destaque
 
-### [Pipeline ETL de Energia com Apache Airflow](https://github.com/SamuelzinPires/airflow-etl-orchestration_ONS)
-Pipeline orquestrado com **Airflow 3** sobre o balanço de energia do ONS: responde qual percentual da energia gerada no Brasil foi renovável, por dia e por subsistema. Validação com **Pandera**, carga **idempotente** em PostgreSQL (DELETE + INSERT por data, numa transação), retry testado com falha forçada, **backfill de ~280 dias** e testes com pytest rodando no **CI**.
-`Airflow 3` `PostgreSQL` `Pandera` `Docker Compose` `pytest` `GitHub Actions`
+### 01 / Pipeline ETL de Energia com Apache Airflow
 
-### [Data Quality Engineering](https://github.com/SamuelzinPires/data-quality-engineering)
-Qualidade de dados sobre **541 mil transações** reais (Online Retail): profiling com DuckDB e **6 regras** em Pandera (completude, faixa, formato e unicidade), com relatório de todas as violações encontradas.
-`DuckDB` `Pandera` `Pandas`
+[![Pipeline ETL de Energia com Apache Airflow — Quanto da energia gerada no Brasil foi renovável, por dia e por subsistema?](assets/profile/projects/airflow-pt.svg)](https://github.com/SamuelzinPires/airflow-etl-orchestration_ONS)
 
-### [CRUD API Data Application](https://github.com/SamuelzinPires/crud-api-data-app)
+Pipeline orquestrado com **Airflow 3** sobre o balanço de energia do ONS. Valida com **Pandera**, carrega de forma **idempotente** no PostgreSQL (DELETE + INSERT por data, numa transação), tem retry testado com falha forçada, **backfill** de ~280 dias e testes com pytest rodando no **CI**.
+
+<p><a href="https://github.com/SamuelzinPires/airflow-etl-orchestration_ONS"><img src="assets/profile/links/code-pt.svg" width="128" height="44" alt="Ver código" /></a></p>
+
+### 02 / Data Quality Engineering
+
+[![Data Quality Engineering — Profiling e regras de validação sobre transações reais de varejo.](assets/profile/projects/data-quality-pt.svg)](https://github.com/SamuelzinPires/data-quality-engineering)
+
+Qualidade de dados sobre **541 mil transações** reais (Online Retail): profiling com DuckDB e **6 regras** em Pandera (completude, faixa, formato e unicidade), com relatório de todas as violações.
+
+<p><a href="https://github.com/SamuelzinPires/data-quality-engineering"><img src="assets/profile/links/code-pt.svg" width="128" height="44" alt="Ver código" /></a></p>
+
+### 03 / CRUD API Data Application
+
+[![CRUD API Data Application — API REST com FastAPI e PostgreSQL, com testes e interface em Streamlit.](assets/profile/projects/crud-api-pt.svg)](https://github.com/SamuelzinPires/crud-api-data-app)
+
 API REST com **FastAPI** e PostgreSQL (5 endpoints), validação com Pydantic, testes com pytest e interface em Streamlit. Carrega as 643 vagas coletadas pelo ETL Vagas Tech.
-`FastAPI` `PostgreSQL` `SQLAlchemy` `Pydantic` `pytest` `Docker`
 
-### [SQL Advanced Analytics — Northwind](https://github.com/SamuelzinPires/northwind-sql-analytics)
+<p><a href="https://github.com/SamuelzinPires/crud-api-data-app"><img src="assets/profile/links/code-pt.svg" width="128" height="44" alt="Ver código" /></a></p>
+
+### 04 / SQL Advanced Analytics — Northwind
+
+[![SQL Advanced Analytics — Northwind — Views de negócio em PostgreSQL com CTEs e Window Functions.](assets/profile/projects/northwind-pt.svg)](https://github.com/SamuelzinPires/northwind-sql-analytics)
+
 7 views de negócio em PostgreSQL com CTEs e Window Functions (LAG, NTILE, SUM OVER), em Docker.
-`PostgreSQL` `CTEs` `Window Functions`
+
+<p><a href="https://github.com/SamuelzinPires/northwind-sql-analytics"><img src="assets/profile/links/code-pt.svg" width="128" height="44" alt="Ver código" /></a></p>
 
 **Outros:** [Data Project Foundations](https://github.com/SamuelzinPires/data-project-foundations) (pytest + Poetry + CI) · [ETL Vagas Tech](https://github.com/SamuelzinPires/etl-vagas-tech) (API JSON paginada → SQLite) · [FinOps Pessoal](https://github.com/SamuelzinPires/finops-data-engineering) (ETL + Streamlit) · [Pipeline ELT AgroTech](https://github.com/SamuelzinPires/Projeto-agro-elt-pipeline-aws) (camadas bronze/prata/ouro em Parquet)
 
-## Agora
+## Tecnologias
 
-- Próximo projeto (nov/2026): pipeline com a API do Mercado Livre e dbt.
-- Montando meu **portfólio** (Astro). O link entra aqui quando a primeira versão estiver no ar.
+### Dados
+
+<p>
+<img src="assets/profile/toolkit/python.svg" width="150" height="70" alt="Python" />
+<img src="assets/profile/toolkit/postgresql.svg" width="150" height="70" alt="PostgreSQL" />
+<img src="assets/profile/toolkit/pandas.svg" width="150" height="70" alt="Pandas" />
+<img src="assets/profile/toolkit/duckdb.svg" width="150" height="70" alt="DuckDB" />
+</p>
+
+### Orquestração e infraestrutura
+
+<p>
+<img src="assets/profile/toolkit/airflow.svg" width="150" height="70" alt="Airflow" />
+<img src="assets/profile/toolkit/docker.svg" width="150" height="70" alt="Docker" />
+<img src="assets/profile/toolkit/github-actions.svg" width="150" height="70" alt="GitHub Actions" />
+<img src="assets/profile/toolkit/linux.svg" width="150" height="70" alt="Linux" />
+</p>
+
+### Qualidade, APIs e apps
+
+<p>
+<img src="assets/profile/toolkit/pytest.svg" width="150" height="70" alt="pytest" />
+<img src="assets/profile/toolkit/pydantic.svg" width="150" height="70" alt="Pydantic" />
+<img src="assets/profile/toolkit/fastapi.svg" width="150" height="70" alt="FastAPI" />
+<img src="assets/profile/toolkit/sqlalchemy.svg" width="150" height="70" alt="SQLAlchemy" />
+<img src="assets/profile/toolkit/streamlit.svg" width="150" height="70" alt="Streamlit" />
+</p>
+
+### Ferramentas
+
+<p>
+<img src="assets/profile/toolkit/git.svg" width="150" height="70" alt="Git" />
+<img src="assets/profile/toolkit/github.svg" width="150" height="70" alt="GitHub" />
+<img src="assets/profile/toolkit/vs-code.svg" width="150" height="70" alt="VS Code" />
+<img src="assets/profile/toolkit/poetry.svg" width="150" height="70" alt="Poetry" />
+</p>
+
+### Em estudo
+
+<p>
+<img src="assets/profile/toolkit/apache-spark.svg" width="150" height="70" alt="Apache Spark" />
+</p>
+
+Também uso **Pandera** (validação de dados) e estudo **Delta Lake** junto com o Spark.
+
+<sub>[Créditos dos ícones](docs/ICONS.md)</sub>
+
+## Em andamento
+
+<details>
+<summary>O que estou construindo agora</summary>
+
+```text
+samuel@dados:~/projetos
+├── Radar de Empresas  → Spark + Delta Lake + Airflow sobre a base aberta do CNPJ
+└── Portfólio          → V2 no ar: portfolio-samuel-8fam.vercel.app
+```
+
+O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA.
+
+</details>
+
+## Contato
+
+Para conversar sobre dados, pipelines ou projetos:
+
+<p><a href="https://www.linkedin.com/in/samuel-pires-de-miranda-767255349/"><img src="assets/profile/links/linkedin-pt.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-pt.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
+
+`samuelpires727@gmail.com` · `@SamuelzinPires`
+
+<p align="center"><img src="assets/profile/footer-pt.svg" width="960" alt="Rodapé: dados confiáveis, um pipeline de cada vez." /></p>
+
+<p align="center"><a href="assets/profile/hero-pt-static.svg">Cabeçalho sem animação</a> · <a href="assets/profile/footer-pt-static.svg">Rodapé sem animação</a></p>

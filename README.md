@@ -113,7 +113,7 @@ samuel@dados:~/projetos
 └── Portfólio          → V2 no ar: portfolio-samuel-8fam.vercel.app
 ```
 
-O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA.
+O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA. apenas para conversação básica
 
 </details>
 

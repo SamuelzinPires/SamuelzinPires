@@ -121,7 +121,7 @@ O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze,
 
 Para conversar sobre dados, pipelines ou projetos:
 
-<p><a href="www.linkedin.com/in/samuel-pires-767255349"><img src="assets/profile/links/linkedin-pt.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-pt.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
+<p><a href="https://www.linkedin.com/in/samuel-pires-767255349/"><img src="assets/profile/links/linkedin-pt.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-pt.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
 
 `samuelpires727@gmail.com` · `@SamuelzinPires`
 

@@ -1,12 +1,12 @@
 <p align="right"><a href="README.md"><img src="assets/profile/links/lang-pt-pt.svg" width="105" height="44" alt="Ler em português" /></a> <a href="README.en.md"><img src="assets/profile/links/lang-en-pt.svg" width="86" height="44" alt="Read in English" /></a> <a href="README.static.md"><img src="assets/profile/links/motion-pt.svg" width="141" height="44" alt="Sem movimento" /></a></p>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile.svg" /><img src="assets/profile/hero-pt.svg" width="960" alt="Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Engenheiro de Dados Júnior." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile.svg" /><img src="assets/profile/hero-pt.svg" width="960" alt="Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Suporte técnico e dados." /></picture></p>
 
 # Samuel Pires
 
-**Engenheiro de Dados Júnior · Goiânia, GO · Sistemas de Informação (UniALFA)**
+**Suporte técnico e dados · Buscando a primeira vaga em TI · Goiânia, GO · Sistemas de Informação (UniALFA)**
 
-Construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado, à idempotência e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ.
+Estudante de Sistemas de Informação, procuro minha **primeira vaga em tecnologia** (estágio, suporte técnico/service desk ou dados júnior). Venho do atendimento, da manutenção de celulares e do ERP, e construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ.
 
 <p><a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
 
@@ -119,11 +119,11 @@ O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze,
 
 ## Contato
 
-Para conversar sobre dados, pipelines ou projetos:
+Para conversar sobre vagas, suporte, dados ou projetos:
 
-<p><a href="https://www.linkedin.com/in/samuel-pires-767255349/"><img src="assets/profile/links/linkedin-pt.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-pt.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
+<p><a href="https://www.linkedin.com/in/samuel-pires-767255349/"><img src="assets/profile/links/linkedin-pt.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samueldevcontato@gmail.com"><img src="assets/profile/links/email-pt.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt.svg" width="114" height="44" alt="Portfólio" /></a></p>
 
-`samuelpires727@gmail.com` · `@SamuelzinPires`
+`samueldevcontato@gmail.com` · `@SamuelzinPires`
 
 <p align="center"><img src="assets/profile/footer-pt.svg" width="960" alt="Rodapé: dados confiáveis, um pipeline de cada vez." /></p>
 

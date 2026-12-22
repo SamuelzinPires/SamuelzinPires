@@ -1,12 +1,12 @@
 <p align="right"><a href="README.md"><img src="assets/profile/links/lang-pt-en.svg" width="105" height="44" alt="Ler em português" /></a> <a href="README.en.md"><img src="assets/profile/links/lang-en-en.svg" width="86" height="44" alt="Read in English" /></a> <a href="README.en.static.md"><img src="assets/profile/links/motion-en.svg" width="102" height="44" alt="No motion" /></a></p>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-en-mobile.svg" /><img src="assets/profile/hero-en.svg" width="960" alt="Dark terminal running the Airflow energy pipeline, with the name Samuel Pires and the title Junior Data Engineer." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-en-mobile.svg" /><img src="assets/profile/hero-en.svg" width="960" alt="Dark terminal running the Airflow energy pipeline, with the name Samuel Pires and the title Tech support and data." /></picture></p>
 
 # Samuel Pires
 
-**Junior Data Engineer · Goiânia, Brazil · Information Systems student (UniALFA)**
+**Tech support and data · Looking for my first IT job · Goiânia, Brazil · Information Systems student (UniALFA)**
 
-I build data pipelines with **Python, SQL and Apache Airflow**, focusing on data quality, idempotency and tests. I'm currently learning **Spark and Delta Lake** in a project on Brazil's open company registry (CNPJ).
+I'm an Information Systems student looking for my **first tech job** (internship, tech support/service desk or junior data). I come from customer service, phone repair and ERP work, and I build data pipelines with **Python, SQL and Apache Airflow**, focusing on data quality and tests. I'm currently learning **Spark and Delta Lake** in a project on Brazil's open company registry (CNPJ).
 
 <p><a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-en.svg" width="114" height="44" alt="Portfolio" /></a></p>
 
@@ -119,11 +119,11 @@ Radar de Empresas is my main project: a lakehouse with bronze, silver and gold l
 
 ## Contact
 
-Happy to talk about data, pipelines or projects:
+Happy to talk about jobs, support, data or projects:
 
-<p><a href="https://www.linkedin.com/in/samuel-pires-de-miranda-767255349/"><img src="assets/profile/links/linkedin-en.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-en.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-en.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-en.svg" width="114" height="44" alt="Portfolio" /></a></p>
+<p><a href="https://www.linkedin.com/in/samuel-pires-767255349/"><img src="assets/profile/links/linkedin-en.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samueldevcontato@gmail.com"><img src="assets/profile/links/email-en.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-en.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-en.svg" width="114" height="44" alt="Portfolio" /></a></p>
 
-`samuelpires727@gmail.com` · `@SamuelzinPires`
+`samueldevcontato@gmail.com` · `@SamuelzinPires`
 
 <p align="center"><img src="assets/profile/footer-en.svg" width="960" alt="Footer: reliable data, one pipeline at a time." /></p>
 

@@ -1,12 +1,12 @@
 <p align="right"><a href="README.static.md"><img src="assets/profile/links/lang-pt-pt-static.svg" width="105" height="44" alt="Ler em português" /></a> <a href="README.en.static.md"><img src="assets/profile/links/lang-en-pt-static.svg" width="86" height="44" alt="Read in English" /></a> <a href="README.md"><img src="assets/profile/links/motion-on-pt-static.svg" width="141" height="44" alt="Com movimento" /></a></p>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile-static.svg" /><img src="assets/profile/hero-pt-static.svg" width="960" alt="Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Engenheiro de Dados Júnior." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-pt-mobile-static.svg" /><img src="assets/profile/hero-pt-static.svg" width="960" alt="Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Suporte técnico e dados." /></picture></p>
 
 # Samuel Pires
 
-**Engenheiro de Dados Júnior · Goiânia, GO · Sistemas de Informação (UniALFA)**
+**Suporte técnico e dados · Buscando a primeira vaga em TI · Goiânia, GO · Sistemas de Informação (UniALFA)**
 
-Construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado, à idempotência e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ.
+Estudante de Sistemas de Informação, procuro minha **primeira vaga em tecnologia** (estágio, suporte técnico/service desk ou dados júnior). Venho do atendimento, da manutenção de celulares e do ERP, e construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ.
 
 <p><a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt-static.svg" width="114" height="44" alt="Portfólio" /></a></p>
 
@@ -113,16 +113,16 @@ samuel@dados:~/projetos
 └── Portfólio          → V2 no ar: portfolio-samuel-8fam.vercel.app
 ```
 
-O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA.
+O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA. apenas para conversação básica
 
 </details>
 
 ## Contato
 
-Para conversar sobre dados, pipelines ou projetos:
+Para conversar sobre vagas, suporte, dados ou projetos:
 
-<p><a href="https://www.linkedin.com/in/samuel-pires-de-miranda-767255349/"><img src="assets/profile/links/linkedin-pt-static.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samuelpires727@gmail.com"><img src="assets/profile/links/email-pt-static.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt-static.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt-static.svg" width="114" height="44" alt="Portfólio" /></a></p>
+<p><a href="https://www.linkedin.com/in/samuel-pires-767255349/"><img src="assets/profile/links/linkedin-pt-static.svg" width="115" height="44" alt="LinkedIn" /></a> <a href="mailto:samueldevcontato@gmail.com"><img src="assets/profile/links/email-pt-static.svg" width="99" height="44" alt="E-mail" /></a> <a href="https://github.com/SamuelzinPires"><img src="assets/profile/links/github-pt-static.svg" width="96" height="44" alt="GitHub" /></a> <a href="https://portfolio-samuel-8fam.vercel.app"><img src="assets/profile/links/portfolio-pt-static.svg" width="114" height="44" alt="Portfólio" /></a></p>
 
-`samuelpires727@gmail.com` · `@SamuelzinPires`
+`samueldevcontato@gmail.com` · `@SamuelzinPires`
 
 <p align="center"><img src="assets/profile/footer-pt-static.svg" width="960" alt="Rodapé: dados confiáveis, um pipeline de cada vez." /></p>

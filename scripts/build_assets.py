@@ -33,32 +33,32 @@ MONO = "Consolas, 'SF Mono', 'Courier New', monospace"
 
 LINKS = {
     "portfolio": "https://portfolio-samuel-8fam.vercel.app",
-    "linkedin": "https://www.linkedin.com/in/samuel-pires-de-miranda-767255349/",
-    "email": "mailto:samuelpires727@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/samuel-pires-767255349/",
+    "email": "mailto:samueldevcontato@gmail.com",
     "github": "https://github.com/SamuelzinPires",
 }
 
 TEXTOS = {
     "pt": {
-        "cargo": "Engenheiro de Dados Júnior",
+        "cargo": "Suporte técnico e dados",
         "stack": "Python · SQL · Airflow · Spark",
         "linha2": "✓ extração · validação Pandera · carga idempotente",
-        "linha3": "✓ 289 dias carregados no PostgreSQL",
+        "linha3": "✓ cerca de 280 dias carregados no PostgreSQL",
         "linha4": "✓ 9 testes passando no CI",
         "etapas": ["Extrair", "Validar", "Carregar"],
         "rodape": "Dados confiáveis, um pipeline de cada vez.",
-        "hero_alt": "Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Engenheiro de Dados Júnior.",
+        "hero_alt": "Terminal escuro rodando o pipeline de energia do Airflow, com o nome Samuel Pires e o cargo Suporte técnico e dados.",
         "rodape_alt": "Rodapé: dados confiáveis, um pipeline de cada vez.",
     },
     "en": {
-        "cargo": "Junior Data Engineer",
+        "cargo": "Tech support and data",
         "stack": "Python · SQL · Airflow · Spark",
         "linha2": "✓ extract · Pandera validation · idempotent load",
-        "linha3": "✓ 289 days loaded into PostgreSQL",
+        "linha3": "✓ about 280 days loaded into PostgreSQL",
         "linha4": "✓ 9 tests passing in CI",
         "etapas": ["Extract", "Validate", "Load"],
         "rodape": "Reliable data, one pipeline at a time.",
-        "hero_alt": "Dark terminal running the Airflow energy pipeline, with the name Samuel Pires and the title Junior Data Engineer.",
+        "hero_alt": "Dark terminal running the Airflow energy pipeline, with the name Samuel Pires and the title Tech support and data.",
         "rodape_alt": "Footer: reliable data, one pipeline at a time.",
     },
 }
@@ -71,7 +71,7 @@ PROJETOS = [
         "titulo": {"pt": "Pipeline ETL de Energia com Apache Airflow", "en": "Energy ETL Pipeline with Apache Airflow"},
         "frase": {"pt": "Quanto da energia gerada no Brasil foi renovável, por dia e por subsistema?",
                   "en": "How much of Brazil's generated energy was renewable, per day and per subsystem?"},
-        "metricas": [("289", {"pt": "dias com dado gravado", "en": "days of stored data"}),
+        "metricas": [("280", {"pt": "dias com dado gravado", "en": "days of stored data"}),
                      ("9", {"pt": "testes no CI", "en": "tests in CI"})],
         "stack": "Airflow 3 · PostgreSQL · Pandera · Docker · pytest · GitHub Actions",
     },

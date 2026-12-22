@@ -20,9 +20,10 @@ UI = {
         "readme": "README.md", "static": "README.static.md",
         "lang_alt": {"pt": "Ler em português", "en": "Read in English"},
         "motion_alt": "Sem movimento", "motion_on_alt": "Com movimento",
-        "subtitulo": "**Engenheiro de Dados Júnior · Goiânia, GO · Sistemas de Informação (UniALFA)**",
-        "sobre": ("Construo pipelines de dados com **Python, SQL e Apache Airflow**, com atenção à qualidade do dado, "
-                  "à idempotência e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ."),
+        "subtitulo": "**Suporte técnico e dados · Buscando a primeira vaga em TI · Goiânia, GO · Sistemas de Informação (UniALFA)**",
+        "sobre": ("Estudante de Sistemas de Informação, procuro minha **primeira vaga em tecnologia** (estágio, suporte técnico/service desk ou dados júnior). "
+                  "Venho do atendimento, da manutenção de celulares e do ERP, e construo pipelines de dados com **Python, SQL e Apache Airflow**, "
+                  "com atenção à qualidade do dado e aos testes. Agora estudo **Spark e Delta Lake** num projeto sobre a base aberta do CNPJ."),
         "nav": [("nav-projetos", "#projetos-em-destaque", "Projetos"), ("nav-tecnologias", "#tecnologias", "Tecnologias"),
                 ("nav-andamento", "#em-andamento", "Em andamento"), ("nav-contato", "#contato", "Contato")],
         "h_proj": "Projetos em destaque", "h_tec": "Tecnologias", "h_and": "Em andamento", "h_cont": "Contato",
@@ -32,8 +33,8 @@ UI = {
         "creditos": "Créditos dos ícones",
         "and_resumo": "O que estou construindo agora",
         "and_texto": ("O Radar de Empresas é o meu projeto principal: um lakehouse com camadas bronze, prata e ouro, "
-                      "histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA."),
-        "cont_texto": "Para conversar sobre dados, pipelines ou projetos:",
+                      "histórico com MERGE e orquestração no Airflow 3. O código é escrito por mim, sem IA. apenas para conversação básica"),
+        "cont_texto": "Para conversar sobre vagas, suporte, dados ou projetos:",
         "estaticos": "Cabeçalho sem animação", "rodape_est": "Rodapé sem animação",
         "codigo_alt": "Ver código",
     },
@@ -41,9 +42,10 @@ UI = {
         "readme": "README.en.md", "static": "README.en.static.md",
         "lang_alt": {"pt": "Ler em português", "en": "Read in English"},
         "motion_alt": "No motion", "motion_on_alt": "With motion",
-        "subtitulo": "**Junior Data Engineer · Goiânia, Brazil · Information Systems student (UniALFA)**",
-        "sobre": ("I build data pipelines with **Python, SQL and Apache Airflow**, focusing on data quality, "
-                  "idempotency and tests. I'm currently learning **Spark and Delta Lake** in a project on Brazil's open company registry (CNPJ)."),
+        "subtitulo": "**Tech support and data · Looking for my first IT job · Goiânia, Brazil · Information Systems student (UniALFA)**",
+        "sobre": ("I'm an Information Systems student looking for my **first tech job** (internship, tech support/service desk or junior data). "
+                  "I come from customer service, phone repair and ERP work, and I build data pipelines with **Python, SQL and Apache Airflow**, "
+                  "focusing on data quality and tests. I'm currently learning **Spark and Delta Lake** in a project on Brazil's open company registry (CNPJ)."),
         "nav": [("nav-projetos", "#featured-projects", "Projects"), ("nav-tecnologias", "#tech-stack", "Tech stack"),
                 ("nav-andamento", "#in-progress", "In progress"), ("nav-contato", "#contact", "Contact")],
         "h_proj": "Featured projects", "h_tec": "Tech stack", "h_and": "In progress", "h_cont": "Contact",
@@ -54,7 +56,7 @@ UI = {
         "and_resumo": "What I'm building now",
         "and_texto": ("Radar de Empresas is my main project: a lakehouse with bronze, silver and gold layers, "
                       "history with MERGE and orchestration on Airflow 3. I write the code myself, without AI."),
-        "cont_texto": "Happy to talk about data, pipelines or projects:",
+        "cont_texto": "Happy to talk about jobs, support, data or projects:",
         "estaticos": "Header without animation", "rodape_est": "Footer without animation",
         "codigo_alt": "View code",
     },
@@ -173,7 +175,7 @@ def readme(lang: str, est: bool) -> str:
         btn("github", lang, est, BA.LINKS["github"], "GitHub"),
         btn("portfolio", lang, est, BA.LINKS["portfolio"], "Portfólio" if lang == "pt" else "Portfolio"),
     ]) + "</p>\n")
-    out.append("`samuelpires727@gmail.com` · `@SamuelzinPires`\n")
+    out.append("`samueldevcontato@gmail.com` · `@SamuelzinPires`\n")
     out.append(f'<p align="center"><img src="{A}/footer-{lang}{suf}.svg" width="960" alt="{t["rodape_alt"]}" /></p>\n')
     if not est:
         out.append(f'<p align="center"><a href="{A}/hero-{lang}-static.svg">{u["estaticos"]}</a> · '
